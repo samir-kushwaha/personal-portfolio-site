@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Futuristic personal portfolio of Samir Kumar Kushwaha — BCA Student, Full-Stack Web Developer, and Software Enthusiast.">
+  <meta name="theme-color" content="#050814">
+  <title>Samir Kumar Kushwaha | BCA Student &amp; Developer Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Animated Futuristic Background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container glass-nav" aria-label="Primary navigation">
+      <a href="#hero" class="brand-logo" aria-label="Samir Kumar Kushwaha Home">
+        <span class="brand-mark">&lt;SK/&gt;</span>
+        <span class="brand-text">Samir<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-glow nav-cta">Hire / Connect</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer glass-panel" id="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#hero" class="mobile-nav-link">01. Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">02. About &amp; BCA</a></li>
+        <li><a href="#skills" class="mobile-nav-link">03. Tech Arsenal</a></li>
+        <li><a href="#projects" class="mobile-nav-link">04. Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link">05. Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary btn-full mobile-drawer-cta">Start a Conversation</a>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill glass-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>BCA Undergraduate &bull; Open to Internships &amp; Collaborations</span>
+          </div>
+
+          <p class="hero-greeting mono">HELLO_WORLD // WELCOME TO MY SPACE</p>
+          <h1 class="hero-title">
+            I'm <span class="gradient-text">Samir Kumar</span><br>
+            <span class="gradient-text-alt">Kushwaha</span>
+          </h1>
+
+          <div class="hero-role-wrapper">
+            <span class="role-prefix mono">&gt;_</span>
+            <span class="sr-only">Full-Stack Web Developer</span>
+            <span aria-hidden="true" id="typed-role" class="typed-role">Full-Stack Web Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description">
+            A passionate <strong>Bachelor of Computer Applications (BCA)</strong> student engineering
+            high-craft digital experiences, responsive web applications, and clean algorithmic solutions
+            at the intersection of futuristic design and reliable code.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item glass-mini">
+              <span class="metric-value" data-count="12">12</span><span class="metric-plus">+</span>
+              <span class="metric-label">Projects Built</span>
+            </div>
+            <div class="metric-item glass-mini">
+              <span class="metric-value" data-count="10">10</span><span class="metric-plus">+</span>
+              <span class="metric-label">Core Technologies</span>
+            </div>
+            <div class="metric-item glass-mini">
+              <span class="metric-value" data-count="100">100</span><span class="metric-plus">%</span>
+              <span class="metric-label">Dedication to Craft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Futuristic HUD Profile Card -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="hud-card glass-panel tilt-card">
+            <div class="hud-header">
+              <div class="hud-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="hud-filename mono">samir_profile.json</span>
+              <span class="hud-badge mono">v2.6</span>
+            </div>
+
+            <div class="hud-avatar-row">
+              <div class="avatar-ring">
+                <div class="avatar-core">
+                  <span>SK</span>
+                </div>
+              </div>
+              <div class="hud-identity">
+                <h2>Samir Kumar Kushwaha</h2>
+                <p class="mono">BCA Student &bull; Developer</p>
+                <div class="hud-tags">
+                  <span class="tag-chip">Web Dev</span>
+                  <span class="tag-chip">DSA</span>
+                  <span class="tag-chip">UI/UX</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hud-code-block mono" aria-label="Developer profile summary">
+              <div class="code-line"><span class="code-key">"degree"</span>: <span class="code-str">"BCA (Computer Applications)"</span>,</div>
+              <div class="code-line"><span class="code-key">"focus"</span>: [<span class="code-str">"Frontend"</span>, <span class="code-str">"Backend"</span>, <span class="code-str">"Databases"</span>],</div>
+              <div class="code-line"><span class="code-key">"languages"</span>: [<span class="code-str">"JS"</span>, <span class="code-str">"Java"</span>, <span class="code-str">"Python"</span>, <span class="code-str">"C++"</span>],</div>
+              <div class="code-line"><span class="code-key">"status"</span>: <span class="code-bool">"Building_Future_Ready_Apps"</span></div>
+            </div>
+
+            <div class="hud-footer">
+              <div class="hud-signal">
+                <span class="signal-bar"></span>
+                <span class="signal-bar"></span>
+                <span class="signal-bar"></span>
+                <span class="signal-bar"></span>
+                <span class="mono">SYSTEM_READY</span>
+              </div>
+              <a href="#skills" class="hud-link mono">Inspect Stack &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="mouse-icon"><span></span></span>
+        <span class="mono">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- About & Academic Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">01 // ABOUT ME</span>
+          <h2 class="section-title">Bridging <span class="gradient-text">Academic Foundations</span> &amp; Modern Software</h2>
+          <p class="section-subtitle">
+            Turning computer science fundamentals from my BCA journey into fast, intuitive, and scalable web applications.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card glass-panel reveal">
+            <div class="card-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3>Who I Am</h3>
+            <p>
+              I'm <strong>Samir Kumar Kushwaha</strong>, an ambitious BCA student driven by curiosity for how
+              software systems work under the hood and how interfaces feel to real users. I enjoy transforming
+              complex requirements into sleek, responsive products.
+            </p>
+            <p>
+              Whether it's designing a glassmorphic frontend, structuring relational schemas, or solving Data Structures
+              and Algorithms challenges, I strive for clarity, performance, and maintainable architecture.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-pill">
+                <span class="highlight-dot"></span>
+                <span>Clean &amp; Semantic Code</span>
+              </div>
+              <div class="highlight-pill">
+                <span class="highlight-dot"></span>
+                <span>Responsive-First Mindset</span>
+              </div>
+              <div class="highlight-pill">
+                <span class="highlight-dot"></span>
+                <span>Continuous Learner</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="timeline-card glass-panel reveal reveal-delay-1">
+            <div class="timeline-header">
+              <h3>BCA Academic &amp; Growth Roadmap</h3>
+              <span class="mono badge-outline">ACADEMIC_LOG</span>
+            </div>
+
+            <div class="timeline-list">
+              <div class="timeline-item">
+                <span class="timeline-node"></span>
+                <div class="timeline-meta mono">CORE DEGREE &bull; PRESENT</div>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p>
+                  Building strong foundations in Data Structures &amp; Algorithms, DBMS, Operating Systems,
+                  Computer Networks, OOP with Java/C++, and Software Engineering.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node"></span>
+                <div class="timeline-meta mono">WEB ENGINEERING</div>
+                <h4>Full-Stack Web Development Focus</h4>
+                <p>
+                  Crafting modern interfaces with HTML5, CSS3, JavaScript (ES6+), React, and RESTful backends
+                  backed by Node.js, MySQL, and MongoDB.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node"></span>
+                <div class="timeline-meta mono">NEXT HORIZON</div>
+                <h4>Internships &amp; Real-World Impact</h4>
+                <p>
+                  Actively seeking software engineering or frontend/full-stack internship opportunities to
+                  contribute to production teams and ship impactful digital products.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">02 // TECH ARSENAL</span>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Capabilities</span></h2>
+          <p class="section-subtitle">
+            A balanced toolkit spanning modern frontend engineering, core BCA programming languages, databases, and developer tooling.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-skill-filter="all" aria-pressed="true">All Stack</button>
+          <button class="filter-btn" type="button" data-skill-filter="frontend" aria-pressed="false">Frontend &amp; UI</button>
+          <button class="filter-btn" type="button" data-skill-filter="backend" aria-pressed="false">Programming &amp; Backend</button>
+          <button class="filter-btn" type="button" data-skill-filter="database" aria-pressed="false">Databases &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Frontend -->
+          <article class="skill-card glass-panel tilt-card reveal" data-category="frontend" data-level="92">
+            <div class="skill-top">
+              <div class="skill-icon">HTML</div>
+              <span class="skill-percent mono">92%</span>
+            </div>
+            <h3>HTML5 &amp; Semantic Web</h3>
+            <p>Accessible markup, SEO-friendly document structure, and modern web standards.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="frontend" data-level="90">
+            <div class="skill-top">
+              <div class="skill-icon">CSS</div>
+              <span class="skill-percent mono">90%</span>
+            </div>
+            <h3>CSS3 &amp; Glassmorphism</h3>
+            <p>Grid, Flexbox, custom properties, keyframe motion, and responsive dark UI systems.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="frontend" data-level="86">
+            <div class="skill-top">
+              <div class="skill-icon">JS</div>
+              <span class="skill-percent mono">86%</span>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>DOM orchestration, async/await, Fetch API, Canvas animations, and modular logic.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="frontend" data-level="78">
+            <div class="skill-top">
+              <div class="skill-icon">UI</div>
+              <span class="skill-percent mono">78%</span>
+            </div>
+            <h3>React &amp; Responsive Design</h3>
+            <p>Component-driven architectures, state management, and mobile-first prototyping.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <!-- Programming & Backend -->
+          <article class="skill-card glass-panel tilt-card reveal" data-category="backend" data-level="85">
+            <div class="skill-top">
+              <div class="skill-icon">JAVA</div>
+              <span class="skill-percent mono">85%</span>
+            </div>
+            <h3>Java &amp; OOP</h3>
+            <p>Object-oriented design, collections framework, exception handling, and core DSA.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="backend" data-level="82">
+            <div class="skill-top">
+              <div class="skill-icon">PY</div>
+              <span class="skill-percent mono">82%</span>
+            </div>
+            <h3>Python &amp; Scripting</h3>
+            <p>Algorithmic problem solving, automation utilities, and clean backend scripting.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="backend" data-level="80">
+            <div class="skill-top">
+              <div class="skill-icon">C++</div>
+              <span class="skill-percent mono">80%</span>
+            </div>
+            <h3>C / C++ &amp; DSA</h3>
+            <p>Memory fundamentals, pointers, recursion, sorting, trees, and graph algorithms.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="backend" data-level="76">
+            <div class="skill-top">
+              <div class="skill-icon">NODE</div>
+              <span class="skill-percent mono">76%</span>
+            </div>
+            <h3>Node.js &amp; Express</h3>
+            <p>REST APIs, JWT authentication flows, middleware architecture, and server routing.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <!-- Databases & Tools -->
+          <article class="skill-card glass-panel tilt-card reveal" data-category="database" data-level="84">
+            <div class="skill-top">
+              <div class="skill-icon">SQL</div>
+              <span class="skill-percent mono">84%</span>
+            </div>
+            <h3>MySQL &amp; DBMS</h3>
+            <p>Relational schema modeling, normalization, complex joins, and indexed queries.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="database" data-level="75">
+            <div class="skill-top">
+              <div class="skill-icon">DB</div>
+              <span class="skill-percent mono">75%</span>
+            </div>
+            <h3>MongoDB</h3>
+            <p>Document-based modeling, aggregation pipelines, and schema validation.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="database" data-level="88">
+            <div class="skill-top">
+              <div class="skill-icon">GIT</div>
+              <span class="skill-percent mono">88%</span>
+            </div>
+            <h3>Git, GitHub &amp; VS Code</h3>
+            <p>Branching workflows, pull requests, debugging, and collaborative version control.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+
+          <article class="skill-card glass-panel tilt-card reveal" data-category="database" data-level="79">
+            <div class="skill-top">
+              <div class="skill-icon">UX</div>
+              <span class="skill-percent mono">79%</span>
+            </div>
+            <h3>Figma &amp; Design Systems</h3>
+            <p>Wireframing, futuristic dark-mode typography, spacing tokens, and micro-interactions.</p>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">03 // FEATURED WORK</span>
+          <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Hands-on applications built to sharpen full-stack engineering, database design, and futuristic UI craftsmanship.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by type">
+          <button class="filter-btn active" type="button" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button class="filter-btn" type="button" data-project-filter="fullstack" aria-pressed="false">Full-Stack</button>
+          <button class="filter-btn" type="button" data-project-filter="frontend" aria-pressed="false">Frontend / UI</button>
+          <button class="filter-btn" type="button" data-project-filter="academic" aria-pressed="false">Academic / Core CS</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-panel tilt-card reveal" data-project-category="fullstack" data-project-id="nexus-campus">
+            <div class="project-preview preview-1">
+              <div class="preview-hud mono">
+                <span>SYS://CAMPUS_ERP</span>
+                <span class="preview-badge">FULL-STACK</span>
+              </div>
+              <div class="preview-graphic" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="mini-bar"></div>
+                  <div class="mini-chart">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>NexusCampus — Student ERP Portal</h3>
+              <p>
+                A centralized BCA academic portal featuring attendance analytics, assignment tracking,
+                role-based dashboards, and timetable scheduling.
+              </p>
+              <div class="project-stack">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-glass open-project-modal" data-project="nexus-campus">
+                  View Architecture
+                </button>
+                <a href="#contact" class="project-link mono">Request Demo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-panel tilt-card reveal reveal-delay-1" data-project-category="frontend" data-project-id="aether-weather">
+            <div class="project-preview preview-2">
+              <div class="preview-hud mono">
+                <span>API://TELEMETRY_UI</span>
+                <span class="preview-badge">FRONTEND</span>
+              </div>
+              <div class="preview-graphic" aria-hidden="true">
+                <div class="mini-orbit">
+                  <div class="orbit-ring"></div>
+                  <div class="orbit-core"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AetherPulse — Live Weather &amp; AQI HUD</h3>
+              <p>
+                Futuristic glassmorphic climate dashboard delivering 7-day forecasts, air quality indices,
+                and dynamic atmospheric gradients from live REST APIs.
+              </p>
+              <div class="project-stack">
+                <span>JavaScript ES6</span>
+                <span>Glass UI</span>
+                <span>REST API</span>
+                <span>Charting</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-glass open-project-modal" data-project="aether-weather">
+                  View Architecture
+                </button>
+                <a href="#contact" class="project-link mono">Request Demo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-panel tilt-card reveal reveal-delay-2" data-project-category="academic" data-project-id="algo-vision">
+            <div class="project-preview preview-3">
+              <div class="preview-hud mono">
+                <span>DSA://PATHFINDER</span>
+                <span class="preview-badge">CORE CS</span>
+              </div>
+              <div class="preview-graphic" aria-hidden="true">
+                <div class="mini-bars">
+                  <span style="height: 35%"></span>
+                  <span style="height: 75%"></span>
+                  <span style="height: 55%"></span>
+                  <span style="height: 92%"></span>
+                  <span style="height: 64%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AlgoVision — Sorting &amp; Graph Visualizer</h3>
+              <p>
+                Interactive educational visualizer built to demonstrate QuickSort, MergeSort, BFS, DFS,
+                and Dijkstra's shortest path in real time with speed controls.
+              </p>
+              <div class="project-stack">
+                <span>TypeScript / JS</span>
+                <span>Canvas API</span>
+                <span>DSA</span>
+                <span>CSS Grid</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-glass open-project-modal" data-project="algo-vision">
+                  View Architecture
+                </button>
+                <a href="#contact" class="project-link mono">Request Demo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-panel tilt-card reveal" data-project-category="fullstack" data-project-id="vault-notes">
+            <div class="project-preview preview-4">
+              <div class="preview-hud mono">
+                <span>CLOUD://MARKDOWN_SYNC</span>
+                <span class="preview-badge">FULL-STACK</span>
+              </div>
+              <div class="preview-graphic" aria-hidden="true">
+                <div class="mini-nodes">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>SynthVault — Encrypted Study Workspace</h3>
+              <p>
+                A sleek note-taking and code-snippet manager for CS students featuring live Markdown preview,
+                tag indexing, and MongoDB persistence.
+              </p>
+              <div class="project-stack">
+                <span>React</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>JWT Auth</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-glass open-project-modal" data-project="vault-notes">
+                  View Architecture
+                </button>
+                <a href="#contact" class="project-link mono">Request Demo &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">04 // CONNECT</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+          <p class="section-subtitle">
+            Looking for a motivated BCA intern, project collaborator, or frontend/full-stack developer? Drop a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info glass-panel reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-intro">
+              I'm open to software development internships, hackathon teams, freelance web projects, and tech discussions.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item glass-mini">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label-xs">EMAIL</span>
+                  <span class="value-text" id="email-text">Temporarily unavailable</span>
+                </div>
+                <button type="button" class="copy-btn mono" id="copy-email-btn" disabled aria-label="Copy email unavailable">Copy</button>
+              </div>
+
+              <div class="contact-item glass-mini">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label-xs">LOCATION</span>
+                  <span class="value-text">India &bull; Remote Ready</span>
+                </div>
+              </div>
+
+              <div class="contact-item glass-mini">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label-xs">AVAILABILITY</span>
+                  <span class="value-text status-available">Available for BCA Internships</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://github.com/samir-kushwaha" target="_blank" rel="noopener noreferrer" class="social-pill glass-pill" aria-label="GitHub Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/feed/foryou/" target="_blank" rel="noopener noreferrer" class="social-pill glass-pill" aria-label="LinkedIn Feed">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+                <span>LinkedIn Feed</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div role="group" aria-label="Email contact temporarily unavailable" class="contact-form glass-panel reveal reveal-delay-1" id="contact-form">
+            <div class="form-header">
+              <h3>Send a Transmission</h3>
+              <span class="mono form-tag">CONTACT_CHANNEL</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input disabled type="text" id="sender-name" aria-describedby="error-name" name="name" placeholder="e.g. Aarav Sharma" autocomplete="name">
+                <span class="field-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="sender-email">Email Address</label>
+                <input disabled type="email" id="sender-email" aria-describedby="error-email" name="email" placeholder="Your email address" autocomplete="email">
+                <span class="field-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Topic</label>
+              <select disabled id="sender-subject" name="subject">
+                <option value="Internship Opportunity">Internship Opportunity</option>
+                <option value="Freelance Web Project">Freelance Web Project</option>
+                <option value="Project Collaboration">Project Collaboration</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea disabled id="sender-message" aria-describedby="error-message" name="message" rows="5" placeholder="Tell me about your idea, role, or project timeline..."></textarea>
+              <span class="field-error" id="error-message"></span>
+            </div>
+
+            <button type="button" disabled class="btn btn-primary btn-full" id="submit-btn">
+              <span>Email Unavailable</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner glass-panel">
+      <div class="footer-brand">
+        <span class="brand-mark">&lt;SK/&gt;</span>
+        <p>&copy; <span id="current-year"></span> Samir Kumar Kushwaha. Crafted with precision &amp; futuristic dark UI.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <dialog class="modal-backdrop" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-card glass-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <span class="mono modal-category" id="modal-category">PROJECT_SPEC</span>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-section">
+        <h4 class="mono">KEY HIGHLIGHTS</h4>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4 class="mono">TECH STACK</h4>
+        <div id="modal-stack" class="project-stack"></div>
+      </div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modal-contact-cta">Inquire About This Build</a>
+        <button type="button" class="btn btn-glass" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast glass-panel" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
